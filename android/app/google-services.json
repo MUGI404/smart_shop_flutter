@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557215130431",
+    "project_id": "duka-yetu-bb172",
+    "storage_bucket": "duka-yetu-bb172.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557215130431:android:8b576b8a046fc2473d298a",
+        "android_client_info": {
+          "package_name": "com.example.smart_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnpUTH7Lg50aiy-9l8wboBXjWA3tcjx44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
